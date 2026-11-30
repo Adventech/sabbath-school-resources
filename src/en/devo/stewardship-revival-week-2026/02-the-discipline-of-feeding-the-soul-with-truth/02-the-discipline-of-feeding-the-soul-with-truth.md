@@ -70,7 +70,7 @@ Here are a few practices for feeding on the Word:
 - **Meditate.** Carry a verse with you and turn it over in your thoughts.
 - **Memorize.** Hidden Scripture becomes strength in temptation and comfort in difficulty.
 - **Pray the Scriptures.** Let God’s Word guide your conversation with Him. Read a promise and thank Him for it. Read a command and ask for strength to obey it. Allow Scripture to become the language of your prayers.
-- **Listen for Application.** Every encounter with th  Word invites response. Ask, What is one thing Go  is asking me to believe, change, surrender, or d  today? The apostle James admonishes us to not onl  be hearers but doers of the Word (James 1:22–25).
+- **Listen for Application.** Every encounter with the Word invites response. Ask, What is one thing God is asking me to believe, change, surrender, or do today? The apostle James admonishes us to not only be hearers but doers of the Word (James 1:22–25).
 
 Each of these practices is an act of cooperation with the Divine—a daily choice to place yourself where transformation happens. You bring your attention; God brings the increase. You bring your willingness; He brings His power.
 
