@@ -23,7 +23,7 @@ For the sanctified steward, health is not an end in itself. It is a means to a g
 
 #### ^[The Body as a Sacred Trust]({"style": {"text": {"color":"#436F83"}}})
 
-Paul calls the body “the temple of the Holy Spirit” (1 Corinthians 6:19, NKJV). Just as the temple belonged to God, our bodies belong to Him and are entrusted to our care.This does not mean we worship the body. Christianity rejects both neglect of the body and obsession with it. The goal is not physical perfection, appearance, or self-exaltation. The body is neither an idol nor an afterthought. It is a sacred trust.
+Paul calls the body “the temple of the Holy Spirit” (1 Corinthians 6:19, NKJV). Just as the temple belonged to God, our bodies belong to Him and are entrusted to our care. This does not mean we worship the body. Christianity rejects both neglect of the body and obsession with it. The goal is not physical perfection, appearance, or self-exaltation. The body is neither an idol nor an afterthought. It is a sacred trust.
 
 Ellen G. White writes, “The body is the only medium through which the mind and the soul are developed for the upbuilding of character.”<sup>2</sup> This perspective transforms the way we think about health. The question is no longer, “What do I want to do with my body?” The better question is, “How can I honor God with what He has entrusted to me?” Every choice we make regarding our physical well-being becomes an act of stewardship because it involves something that belongs to God.
 
@@ -39,7 +39,9 @@ Scripture does not make that distinction. God created us as integrated beings. W
 
 When Elijah collapsed exhausted beneath the juniper tree, God first gave him rest, food, and water before renewing his ministry (1 Kings 19:5–8). Daniel’s decision to honor God in matters of diet was not merely a health choice; it was a spiritual choice. The result was not only physical well-being, but mental clarity, spiritual discernment, and usefulness in God’s service.
 
-Jesus preached to the crowds, but He also fed them. He forgave sins, but He also healed disease. Christ cared for the whole person because He created the whole person. Healthy living, therefore, is not merely a physical matter—it is a spiritual matter.The Purpose of Health Reform
+Jesus preached to the crowds, but He also fed them. He forgave sins, but He also healed disease. Christ cared for the whole person because He created the whole person. Healthy living, therefore, is not merely a physical matter—it is a spiritual matter.
+
+### ^[The Purpose of Health Reform]({"style": {"text": {"color":"#436F83"}}})
 
 Seventh-day Adventists have long understood that health is a spiritual stewardship. The purpose of health reform has never been merely to help people live longer, but to help God’s people live more fully for Him.
 
