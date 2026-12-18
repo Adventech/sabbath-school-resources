@@ -34,54 +34,54 @@ title: Music and Podcasts
 
 **Week 1 Podcast**
 
-!a[KD-01.mp3] A Baby and a Basket {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
+!a[https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-01.mp3] A Baby and a Basket {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
 
 **Week 2 Podcast**
 
-!a[KD-02.mp3] God in the Burning Bush {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
+!a[https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-02.mp3] God in the Burning Bush {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
 
 **Week 3 Podcast**
 
-!a[KD-03.mp3] “Let My People Go” {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
+!a[https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-03.mp3] “Let My People Go” {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
 
 **Week 4 Podcast**
 
-!a[KD-04.mp3] The Painted Doorposts {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
+!a[https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-04.mp3] The Painted Doorposts {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
 
 **Week 5 Podcast**
 
-!a[KD-05.mp3] An Ocean Wall {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
+!a[https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-05.mp3] An Ocean Wall {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
 
 **Week 6 Podcast**
 
-!a[KD-06.mp3] Miracle Water {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
+!a[https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-06.mp3] Miracle Water {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
 
 **Week 7 Podcast**
 
-!a[KD-07.mp3] Food From Heaven {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
+!a[https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-07.mp3] Food From Heaven {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
 
 **Week 8 Podcast**
 
-!a[KD-08.mp3] A Family Visit {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
+!a[https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-08.mp3] A Family Visit {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
 
 **Week 9 Podcast**
 
-!a[KD-09.mp3] The Ten Commandments: 1-4 {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
+!a[https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-09.mp3] The Ten Commandments: 1-4 {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
 
 **Week 10 Podcast**
 
-!a[KD-10.mp3] The Ten Commandments: 5-10 {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
+!a[https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-10.mp3] The Ten Commandments: 5-10 {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
 
 **Week 11 Podcast**
 
-!a[KD-11.mp3] The Golden Calf {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
+!a[https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-11.mp3] The Golden Calf {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
 
 **Week 12 Podcast**
 
-!a[KD-12.mp3] Building the Sanctuary {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
+!a[https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-12.mp3] Building the Sanctuary {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
 
 **Week 13 Podcast**
 
-!a[KD-13.mp3] Remembering God’s Goodness {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
+!a[https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-13.mp3] Remembering God’s Goodness {"credits":[{"key":"Narrator","value":"Nina Atcheson"},{"key":"Music","value":"Lindsey Mills"},{"key":"Sound Engineer","value":"Bradley Martin (Faith FM Australia)"}],"title": "Credits","copyright":"Copyright © 2026 General Conference Corporation of Seventh-day Adventists®"}
 
 ```
