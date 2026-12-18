@@ -1,0 +1,565 @@
+audio:
+  - artist: Alive in Jesus
+    podcast:
+      source: 'english-aij-primary.xml'
+      image: episodeart-pr-b01.jpg
+    tracks:
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-01.mp3
+        target: en/aij/2027-01-pr/01
+        title: 1. Moses’ Early Years
+        podcast:
+          title: "Lesson 1 – Moses’ Early Years (December 27-January 2)"
+          description: "Primary, Year B, Quarter 1, lesson 1<br/>BIG IDEA: God prepares people to do a big work for Him.<br/>This week’s lesson is based on Exodus 1; 2:1-10; Patriarchs and Prophets, pp. 241-246; The Story of Redemption, pp. 106-108; and The Seventh-day Adventist Bible Commentary, vol. 1, p. 1099. Love and Respect God
+          duration: "00:08:04"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-02.mp3
+        target: en/aij/2027-01-pr/01
+        title: 2. From the Palace to the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-03.mp3
+        target: en/aij/2027-01-pr/01
+        title: 3. “Let My People Go!”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-04.mp3
+        target: en/aij/2027-01-pr/01
+        title: 4. Miraculous Rescue
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-05.mp3
+        target: en/aij/2027-01-pr/01
+        title: 5. A Path Through the Sea
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-06.mp3
+        target: en/aij/2027-01-pr/01
+        title: 6. Water in the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-07.mp3
+        target: en/aij/2027-01-pr/01
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-08.mp3
+        target: en/aij/2027-01-pr/01
+        title: 8. Family Reunion
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-09.mp3
+        target: en/aij/2027-01-pr/01
+        title: 9. Love and Respect God
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-10.mp3
+        target: en/aij/2027-01-pr/01
+        title: 10. Love and Respect Others
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-11.mp3
+        target: en/aij/2027-01-pr/01
+        title: 11. Tablets of Stone and a Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-12.mp3
+        target: en/aij/2027-01-pr/01
+        title: 12. Building the Tabernacle
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-13.mp3
+        target: en/aij/2027-01-pr/01
+        title: 13. Salvation in the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-02.mp3
+        target: en/aij/2027-01-pr/02
+        title: 2. From the Palace to the Desert
+        podcast:
+          title: "Lesson 2 – From the Palace to the Desert (January 3-9)"
+          description: "Primary, Year B, Quarter 1, lesson 2<br/>BIG IDEA: When God asks me to do something for Him, He will help me to do it.<br/>This week’s lesson is based on Exodus 2:11-23; 3; and 4:1-17; Patriarchs and Prophets, pp. 246-256; The Seventh-day Adventist Bible Commentary, vol.1, p. 1099; Fundamentals of Christian Education, pp. 342, 343; The Ministry of Healing, pp. 474, 475; and Education, pp. 62-64. Miraculous Rescue
+          duration: "00:11:40"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-01.mp3
+        target: en/aij/2027-01-pr/02
+        title: 1. Moses’ Early Years
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-03.mp3
+        target: en/aij/2027-01-pr/02
+        title: 3. “Let My People Go!”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-04.mp3
+        target: en/aij/2027-01-pr/02
+        title: 4. Miraculous Rescue
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-05.mp3
+        target: en/aij/2027-01-pr/02
+        title: 5. A Path Through the Sea
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-06.mp3
+        target: en/aij/2027-01-pr/02
+        title: 6. Water in the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-07.mp3
+        target: en/aij/2027-01-pr/02
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-08.mp3
+        target: en/aij/2027-01-pr/02
+        title: 8. Family Reunion
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-09.mp3
+        target: en/aij/2027-01-pr/02
+        title: 9. Love and Respect God
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-10.mp3
+        target: en/aij/2027-01-pr/02
+        title: 10. Love and Respect Others
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-11.mp3
+        target: en/aij/2027-01-pr/02
+        title: 11. Tablets of Stone and a Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-12.mp3
+        target: en/aij/2027-01-pr/02
+        title: 12. Building the Tabernacle
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-13.mp3
+        target: en/aij/2027-01-pr/02
+        title: 13. Salvation in the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-03.mp3
+        target: en/aij/2027-01-pr/03
+        title: 3. “Let My People Go!”
+        podcast:
+          title: "Lesson 3 – “Let My People Go!” (January 10-16)"
+          description: "Primary, Year B, Quarter 1, lesson 3<br/>BIG IDEA: God is the one true powerful God.<br/>This week’s lesson is based on Exodus 4:18-31; Psalm 105:28-36; Patriarchs and Prophets, pp. 257-280; and The Seventh-day Adventist Bible Commentary, vol. 1, pp. 515-545. A Path Through the Sea
+          duration: "00:13:15"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-01.mp3
+        target: en/aij/2027-01-pr/03
+        title: 1. Moses’ Early Years
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-02.mp3
+        target: en/aij/2027-01-pr/03
+        title: 2. From the Palace to the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-04.mp3
+        target: en/aij/2027-01-pr/03
+        title: 4. Miraculous Rescue
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-05.mp3
+        target: en/aij/2027-01-pr/03
+        title: 5. A Path Through the Sea
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-06.mp3
+        target: en/aij/2027-01-pr/03
+        title: 6. Water in the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-07.mp3
+        target: en/aij/2027-01-pr/03
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-08.mp3
+        target: en/aij/2027-01-pr/03
+        title: 8. Family Reunion
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-09.mp3
+        target: en/aij/2027-01-pr/03
+        title: 9. Love and Respect God
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-10.mp3
+        target: en/aij/2027-01-pr/03
+        title: 10. Love and Respect Others
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-11.mp3
+        target: en/aij/2027-01-pr/03
+        title: 11. Tablets of Stone and a Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-12.mp3
+        target: en/aij/2027-01-pr/03
+        title: 12. Building the Tabernacle
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-13.mp3
+        target: en/aij/2027-01-pr/03
+        title: 13. Salvation in the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-04.mp3
+        target: en/aij/2027-01-pr/04
+        title: 4. Miraculous Rescue
+        podcast:
+          title: "Lesson 4 – Miraculous Rescue (January 17-23)"
+          description: "Primary, Year B, Quarter 1, lesson 4<br/>BIG IDEA: God protects and delivers with His mighty power.<br/>This week’s lesson is based on Exodus 11 to 13:16; Patriarchs and Prophets, pp. 273-282; and The Seventh-day Adventist Bible Commentary, vol. 1, pp. 546-560. Extra Reading: The Bible Story, vol. 2, pp. 113-123.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:09:48"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-01.mp3
+        target: en/aij/2027-01-pr/04
+        title: 1. Moses’ Early Years
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-02.mp3
+        target: en/aij/2027-01-pr/04
+        title: 2. From the Palace to the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-03.mp3
+        target: en/aij/2027-01-pr/04
+        title: 3. “Let My People Go!”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-05.mp3
+        target: en/aij/2027-01-pr/04
+        title: 5. A Path Through the Sea
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-06.mp3
+        target: en/aij/2027-01-pr/04
+        title: 6. Water in the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-07.mp3
+        target: en/aij/2027-01-pr/04
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-08.mp3
+        target: en/aij/2027-01-pr/04
+        title: 8. Family Reunion
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-09.mp3
+        target: en/aij/2027-01-pr/04
+        title: 9. Love and Respect God
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-10.mp3
+        target: en/aij/2027-01-pr/04
+        title: 10. Love and Respect Others
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-11.mp3
+        target: en/aij/2027-01-pr/04
+        title: 11. Tablets of Stone and a Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-12.mp3
+        target: en/aij/2027-01-pr/04
+        title: 12. Building the Tabernacle
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-13.mp3
+        target: en/aij/2027-01-pr/04
+        title: 13. Salvation in the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-05.mp3
+        target: en/aij/2027-01-pr/05
+        title: 5. A Path Through the Sea
+        podcast:
+          title: "Lesson 5 – A Path Through the Sea (January 24-30)"
+          description: "Primary, Year B, Quarter 1, lesson 5<br/>BIG IDEA: God is the most trustworthy leader of all.<br/>This week’s lesson is based on Exodus 13:17 to 15:21; Patriarchs and Prophets, pp. 282-290; Testimonies for the Church, vol. 1, p. 265; Testimonies for the Church, vol. 4, pp. 20-28; and The Seventh-day Adventist Bible Commentary, vol. 1, pp. 568-573. Extra Reading: The Bible Story, vol. 2, pp. 123-138.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:10:27"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-01.mp3
+        target: en/aij/2027-01-pr/05
+        title: 1. Moses’ Early Years
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-02.mp3
+        target: en/aij/2027-01-pr/05
+        title: 2. From the Palace to the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-03.mp3
+        target: en/aij/2027-01-pr/05
+        title: 3. “Let My People Go!”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-04.mp3
+        target: en/aij/2027-01-pr/05
+        title: 4. Miraculous Rescue
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-06.mp3
+        target: en/aij/2027-01-pr/05
+        title: 6. Water in the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-07.mp3
+        target: en/aij/2027-01-pr/05
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-08.mp3
+        target: en/aij/2027-01-pr/05
+        title: 8. Family Reunion
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-09.mp3
+        target: en/aij/2027-01-pr/05
+        title: 9. Love and Respect God
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-10.mp3
+        target: en/aij/2027-01-pr/05
+        title: 10. Love and Respect Others
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-11.mp3
+        target: en/aij/2027-01-pr/05
+        title: 11. Tablets of Stone and a Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-12.mp3
+        target: en/aij/2027-01-pr/05
+        title: 12. Building the Tabernacle
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-13.mp3
+        target: en/aij/2027-01-pr/05
+        title: 13. Salvation in the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-06.mp3
+        target: en/aij/2027-01-pr/06
+        title: 6. Water in the Desert
+        podcast:
+          title: "Lesson 6 – Water in the Desert (January 31-February 6)"
+          description: "Primary, Year B, Quarter 1, lesson 6<br/>BIG IDEA: God provides for my needs, so I can be content and grateful.<br/>This week’s lesson is based on Exodus 15:22-27; Exodus 17:1-7; Patriarchs and Prophets, pp. 291, 297, 298; and The Seventh-day Adventist Bible Commentary, vol. 1, pp. 573-575. A Path Through the Sea
+          duration: "00:08:29"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-01.mp3
+        target: en/aij/2027-01-pr/06
+        title: 1. Moses’ Early Years
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-02.mp3
+        target: en/aij/2027-01-pr/06
+        title: 2. From the Palace to the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-03.mp3
+        target: en/aij/2027-01-pr/06
+        title: 3. “Let My People Go!”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-04.mp3
+        target: en/aij/2027-01-pr/06
+        title: 4. Miraculous Rescue
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-05.mp3
+        target: en/aij/2027-01-pr/06
+        title: 5. A Path Through the Sea
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-07.mp3
+        target: en/aij/2027-01-pr/06
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-08.mp3
+        target: en/aij/2027-01-pr/06
+        title: 8. Family Reunion
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-09.mp3
+        target: en/aij/2027-01-pr/06
+        title: 9. Love and Respect God
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-10.mp3
+        target: en/aij/2027-01-pr/06
+        title: 10. Love and Respect Others
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-11.mp3
+        target: en/aij/2027-01-pr/06
+        title: 11. Tablets of Stone and a Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-12.mp3
+        target: en/aij/2027-01-pr/06
+        title: 12. Building the Tabernacle
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-13.mp3
+        target: en/aij/2027-01-pr/06
+        title: 13. Salvation in the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-07.mp3
+        target: en/aij/2027-01-pr/07
+        title: 7. Food From Heaven
+        podcast:
+          title: "Lesson 7 – Food From Heaven (February 7-13)"
+          description: "Primary, Year B, Quarter 1, lesson 7<br/>BIG IDEA: God is gracious every day, even when we forget how He has provided for us in the past.<br/>This week’s lesson is based on Exodus 16; Numbers 11:4-23 and 31-34; Patriarchs and Prophets, pp. 292-297 and 377-382; The Seventh-day Adventist Bible Commentary, vol. 1, pp. 577-591. Extra Reading: The Bible Story, vol. 2, pp. 141-145.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:09:34"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-01.mp3
+        target: en/aij/2027-01-pr/07
+        title: 1. Moses’ Early Years
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-02.mp3
+        target: en/aij/2027-01-pr/07
+        title: 2. From the Palace to the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-03.mp3
+        target: en/aij/2027-01-pr/07
+        title: 3. “Let My People Go!”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-04.mp3
+        target: en/aij/2027-01-pr/07
+        title: 4. Miraculous Rescue
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-05.mp3
+        target: en/aij/2027-01-pr/07
+        title: 5. A Path Through the Sea
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-06.mp3
+        target: en/aij/2027-01-pr/07
+        title: 6. Water in the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-08.mp3
+        target: en/aij/2027-01-pr/07
+        title: 8. Family Reunion
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-09.mp3
+        target: en/aij/2027-01-pr/07
+        title: 9. Love and Respect God
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-10.mp3
+        target: en/aij/2027-01-pr/07
+        title: 10. Love and Respect Others
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-11.mp3
+        target: en/aij/2027-01-pr/07
+        title: 11. Tablets of Stone and a Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-12.mp3
+        target: en/aij/2027-01-pr/07
+        title: 12. Building the Tabernacle
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-13.mp3
+        target: en/aij/2027-01-pr/07
+        title: 13. Salvation in the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-08.mp3
+        target: en/aij/2027-01-pr/08
+        title: 8. Family Reunion
+        podcast:
+          title: "Lesson 8 – Family Reunion (February 14-20)"
+          description: "Primary, Year B, Quarter 1, lesson 8<br/>BIG IDEA: Families are one of God’s wonderful blessings.<br/>This week’s lesson is based on Exodus 18; Patriarchs and Prophets, pp. 300, 301, 383, 384; and The Seventh-day Adventist Bible Commentary, vol. 1, pp. 588-591.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:08:03"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-01.mp3
+        target: en/aij/2027-01-pr/08
+        title: 1. Moses’ Early Years
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-02.mp3
+        target: en/aij/2027-01-pr/08
+        title: 2. From the Palace to the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-03.mp3
+        target: en/aij/2027-01-pr/08
+        title: 3. “Let My People Go!”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-04.mp3
+        target: en/aij/2027-01-pr/08
+        title: 4. Miraculous Rescue
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-05.mp3
+        target: en/aij/2027-01-pr/08
+        title: 5. A Path Through the Sea
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-06.mp3
+        target: en/aij/2027-01-pr/08
+        title: 6. Water in the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-07.mp3
+        target: en/aij/2027-01-pr/08
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-09.mp3
+        target: en/aij/2027-01-pr/08
+        title: 9. Love and Respect God
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-10.mp3
+        target: en/aij/2027-01-pr/08
+        title: 10. Love and Respect Others
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-11.mp3
+        target: en/aij/2027-01-pr/08
+        title: 11. Tablets of Stone and a Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-12.mp3
+        target: en/aij/2027-01-pr/08
+        title: 12. Building the Tabernacle
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-13.mp3
+        target: en/aij/2027-01-pr/08
+        title: 13. Salvation in the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-09.mp3
+        target: en/aij/2027-01-pr/09
+        title: 9. Love and Respect God
+        podcast:
+          title: "Lesson 9 – Love and Respect God (February 21-27)"
+          description: "Primary, Year B, Quarter 1, lesson 9<br/>BIG IDEA: God teaches me how to show love and respect for Him.<br/>This week’s lesson is based on Exodus 19; 20:1-11; Patriarchs and Prophets, pp. 303-308, 331-342; and The Seventh-day Adventist Bible Commentary, vol. 1, pp. 593-605. A Path Through the Sea
+          duration: "00:12:15"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-01.mp3
+        target: en/aij/2027-01-pr/09
+        title: 1. Moses’ Early Years
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-02.mp3
+        target: en/aij/2027-01-pr/09
+        title: 2. From the Palace to the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-03.mp3
+        target: en/aij/2027-01-pr/09
+        title: 3. “Let My People Go!”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-04.mp3
+        target: en/aij/2027-01-pr/09
+        title: 4. Miraculous Rescue
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-05.mp3
+        target: en/aij/2027-01-pr/09
+        title: 5. A Path Through the Sea
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-06.mp3
+        target: en/aij/2027-01-pr/09
+        title: 6. Water in the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-07.mp3
+        target: en/aij/2027-01-pr/09
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-08.mp3
+        target: en/aij/2027-01-pr/09
+        title: 8. Family Reunion
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-10.mp3
+        target: en/aij/2027-01-pr/09
+        title: 10. Love and Respect Others
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-11.mp3
+        target: en/aij/2027-01-pr/09
+        title: 11. Tablets of Stone and a Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-12.mp3
+        target: en/aij/2027-01-pr/09
+        title: 12. Building the Tabernacle
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-13.mp3
+        target: en/aij/2027-01-pr/09
+        title: 13. Salvation in the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-10.mp3
+        target: en/aij/2027-01-pr/10
+        title: 10. Love and Respect Others
+        podcast:
+          title: "Lesson 10 – Love and Respect Others (February 28-March 6)"
+          description: "Primary, Year B, Quarter 1, lesson 10<br/>BIG IDEA: God teaches me how to show love and respect<br/>This week’s lesson is based on Exodus 20:12-26; Patriarchs and Prophets, pp. 308-310; and The Seventh-day Adventist Bible Commentary, vol. 1, pp. 606-609. Love and Respect God
+          duration: "00:10:31"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-01.mp3
+        target: en/aij/2027-01-pr/10
+        title: 1. Moses’ Early Years
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-02.mp3
+        target: en/aij/2027-01-pr/10
+        title: 2. From the Palace to the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-03.mp3
+        target: en/aij/2027-01-pr/10
+        title: 3. “Let My People Go!”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-04.mp3
+        target: en/aij/2027-01-pr/10
+        title: 4. Miraculous Rescue
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-05.mp3
+        target: en/aij/2027-01-pr/10
+        title: 5. A Path Through the Sea
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-06.mp3
+        target: en/aij/2027-01-pr/10
+        title: 6. Water in the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-07.mp3
+        target: en/aij/2027-01-pr/10
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-08.mp3
+        target: en/aij/2027-01-pr/10
+        title: 8. Family Reunion
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-09.mp3
+        target: en/aij/2027-01-pr/10
+        title: 9. Love and Respect God
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-11.mp3
+        target: en/aij/2027-01-pr/10
+        title: 11. Tablets of Stone and a Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-12.mp3
+        target: en/aij/2027-01-pr/10
+        title: 12. Building the Tabernacle
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-13.mp3
+        target: en/aij/2027-01-pr/10
+        title: 13. Salvation in the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-11.mp3
+        target: en/aij/2027-01-pr/11
+        title: 11. Tablets of Stone and a Golden Calf
+        podcast:
+          title: "Lesson 11 – Tablets of Stone and a Golden Calf (March 7-13)"
+          description: "Primary, Year B, Quarter 1, lesson 11<br/>BIG IDEA: God loves me and wants me to be His committed friend.<br/>This week’s lesson is based on Exodus 24:12-18; 31:18; 32; 34:1-9, 29-35; Patriarchs and Prophets, pp. 313-330; and The Seventh-day Adventist Bible Commentary, vol. 1, p. 1109. Love and Respect God
+          duration: "00:10:12"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-01.mp3
+        target: en/aij/2027-01-pr/11
+        title: 1. Moses’ Early Years
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-02.mp3
+        target: en/aij/2027-01-pr/11
+        title: 2. From the Palace to the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-03.mp3
+        target: en/aij/2027-01-pr/11
+        title: 3. “Let My People Go!”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-04.mp3
+        target: en/aij/2027-01-pr/11
+        title: 4. Miraculous Rescue
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-05.mp3
+        target: en/aij/2027-01-pr/11
+        title: 5. A Path Through the Sea
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-06.mp3
+        target: en/aij/2027-01-pr/11
+        title: 6. Water in the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-07.mp3
+        target: en/aij/2027-01-pr/11
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-08.mp3
+        target: en/aij/2027-01-pr/11
+        title: 8. Family Reunion
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-09.mp3
+        target: en/aij/2027-01-pr/11
+        title: 9. Love and Respect God
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-10.mp3
+        target: en/aij/2027-01-pr/11
+        title: 10. Love and Respect Others
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-12.mp3
+        target: en/aij/2027-01-pr/11
+        title: 12. Building the Tabernacle
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-13.mp3
+        target: en/aij/2027-01-pr/11
+        title: 13. Salvation in the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-12.mp3
+        target: en/aij/2027-01-pr/12
+        title: 12. Building the Tabernacle
+        podcast:
+          title: "Lesson 12 – Building the Tabernacle (March 14-20)"
+          description: "Primary, Year B, Quarter 1, lesson 12<br/>BIG IDEA: God wants to be very close to His people.<br/>This week’s lesson is based on Exodus 25–27; 30; 37; 38; 40; Patriarchs and Prophets, pp. 343-350. Extra Reading: The Bible Story, vol. 2, pp. 182-187.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:09:17"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-01.mp3
+        target: en/aij/2027-01-pr/12
+        title: 1. Moses’ Early Years
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-02.mp3
+        target: en/aij/2027-01-pr/12
+        title: 2. From the Palace to the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-03.mp3
+        target: en/aij/2027-01-pr/12
+        title: 3. “Let My People Go!”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-04.mp3
+        target: en/aij/2027-01-pr/12
+        title: 4. Miraculous Rescue
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-05.mp3
+        target: en/aij/2027-01-pr/12
+        title: 5. A Path Through the Sea
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-06.mp3
+        target: en/aij/2027-01-pr/12
+        title: 6. Water in the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-07.mp3
+        target: en/aij/2027-01-pr/12
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-08.mp3
+        target: en/aij/2027-01-pr/12
+        title: 8. Family Reunion
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-09.mp3
+        target: en/aij/2027-01-pr/12
+        title: 9. Love and Respect God
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-10.mp3
+        target: en/aij/2027-01-pr/12
+        title: 10. Love and Respect Others
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-11.mp3
+        target: en/aij/2027-01-pr/12
+        title: 11. Tablets of Stone and a Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-13.mp3
+        target: en/aij/2027-01-pr/12
+        title: 13. Salvation in the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-13.mp3
+        target: en/aij/2027-01-pr/13
+        title: 13. Salvation in the Sanctuary
+        podcast:
+          title: "Lesson 13 – Salvation in the Sanctuary (March 20-27)"
+          description: "Primary, Year B, Quarter 1, lesson 13<br/>BIG IDEA: The sanctuary shows God’s plan to save me.<br/>This week’s lesson is based on Exodus 36-38; and Patriarchs and Prophets, pp. 352-357.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:12:07"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-01.mp3
+        target: en/aij/2027-01-pr/13
+        title: 1. Moses’ Early Years
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-02.mp3
+        target: en/aij/2027-01-pr/13
+        title: 2. From the Palace to the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-03.mp3
+        target: en/aij/2027-01-pr/13
+        title: 3. “Let My People Go!”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-04.mp3
+        target: en/aij/2027-01-pr/13
+        title: 4. Miraculous Rescue
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-05.mp3
+        target: en/aij/2027-01-pr/13
+        title: 5. A Path Through the Sea
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-06.mp3
+        target: en/aij/2027-01-pr/13
+        title: 6. Water in the Desert
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-07.mp3
+        target: en/aij/2027-01-pr/13
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-08.mp3
+        target: en/aij/2027-01-pr/13
+        title: 8. Family Reunion
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-09.mp3
+        target: en/aij/2027-01-pr/13
+        title: 9. Love and Respect God
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-10.mp3
+        target: en/aij/2027-01-pr/13
+        title: 10. Love and Respect Others
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-11.mp3
+        target: en/aij/2027-01-pr/13
+        title: 11. Tablets of Stone and a Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-pr/assets/PR-12.mp3
+        target: en/aij/2027-01-pr/13
+        title: 12. Building the Tabernacle
