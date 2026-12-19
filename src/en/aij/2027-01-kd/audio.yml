@@ -1,0 +1,565 @@
+audio:
+  - artist: Alive in Jesus
+    podcast:
+      source: 'english-aij-kindergarten.xml'
+      image: episodeart-kd-b01.jpg
+    tracks:
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-01.mp3
+        target: en/aij/2027-01-kd/01
+        title: 1. A Baby and a Basket
+        podcast:
+          title: "Lesson 1 – A Baby and a Basket (December 27-January 2)"
+          description: "Kindergarten, Year B, Quarter 1, lesson 1<br/>BIG IDEA: God’s way is best. He has great plans for my life.<br/>This week’s lesson is based on Exodus 1; 2:1-10; Patriarchs and Prophets, pp. 241-246.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:10:09"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-02.mp3
+        target: en/aij/2027-01-kd/01
+        title: 2. God in the Burning Bush
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-03.mp3
+        target: en/aij/2027-01-kd/01
+        title: 3. “Let My People Go”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-04.mp3
+        target: en/aij/2027-01-kd/01
+        title: 4. The Painted Doorposts
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-05.mp3
+        target: en/aij/2027-01-kd/01
+        title: 5. An Ocean Wall
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-06.mp3
+        target: en/aij/2027-01-kd/01
+        title: 6. Miracle Water
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-07.mp3
+        target: en/aij/2027-01-kd/01
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-08.mp3
+        target: en/aij/2027-01-kd/01
+        title: 8. A Family Visit
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-09.mp3
+        target: en/aij/2027-01-kd/01
+        title: "9. The Ten Commandments: 1-4"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-10.mp3
+        target: en/aij/2027-01-kd/01
+        title: "10. The Ten Commandments: 5-10"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-11.mp3
+        target: en/aij/2027-01-kd/01
+        title: 11. The Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-12.mp3
+        target: en/aij/2027-01-kd/01
+        title: 12. Building the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-13.mp3
+        target: en/aij/2027-01-kd/01
+        title: 13. Remembering God’s Goodness
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-02.mp3
+        target: en/aij/2027-01-kd/02
+        title: 2. God in the Burning Bush
+        podcast:
+          title: "Lesson 2 – God in the Burning Bush (January 3-9)"
+          description: "Kindergarten, Year B, Quarter 1, lesson 2<br/>BIG IDEA: God’s way is best. I can follow Him.<br/>This week’s lesson is based on Exodus 2:11-23; 3; 4:1-17; Patriarchs and Prophets, pp. 246-256.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:10:21"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-01.mp3
+        target: en/aij/2027-01-kd/02
+        title: 1. A Baby and a Basket
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-03.mp3
+        target: en/aij/2027-01-kd/02
+        title: 3. “Let My People Go”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-04.mp3
+        target: en/aij/2027-01-kd/02
+        title: 4. The Painted Doorposts
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-05.mp3
+        target: en/aij/2027-01-kd/02
+        title: 5. An Ocean Wall
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-06.mp3
+        target: en/aij/2027-01-kd/02
+        title: 6. Miracle Water
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-07.mp3
+        target: en/aij/2027-01-kd/02
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-08.mp3
+        target: en/aij/2027-01-kd/02
+        title: 8. A Family Visit
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-09.mp3
+        target: en/aij/2027-01-kd/02
+        title: "9. The Ten Commandments: 1-4"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-10.mp3
+        target: en/aij/2027-01-kd/02
+        title: "10. The Ten Commandments: 5-10"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-11.mp3
+        target: en/aij/2027-01-kd/02
+        title: 11. The Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-12.mp3
+        target: en/aij/2027-01-kd/02
+        title: 12. Building the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-13.mp3
+        target: en/aij/2027-01-kd/02
+        title: 13. Remembering God’s Goodness
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-03.mp3
+        target: en/aij/2027-01-kd/03
+        title: 3. “Let My People Go”
+        podcast:
+          title: "Lesson 3 – “Let My People Go” (January 10-16)"
+          description: "Kindergarten, Year B, Quarter 1, lesson 3<br/>BIG IDEA: God’s way is best. He is mighty to save.<br/>This week’s lesson is based on Exodus 4:18-Exodus 11; with insights from Patriarchs and Prophets, pp. 257-272.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:10:41"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-01.mp3
+        target: en/aij/2027-01-kd/03
+        title: 1. A Baby and a Basket
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-02.mp3
+        target: en/aij/2027-01-kd/03
+        title: 2. God in the Burning Bush
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-04.mp3
+        target: en/aij/2027-01-kd/03
+        title: 4. The Painted Doorposts
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-05.mp3
+        target: en/aij/2027-01-kd/03
+        title: 5. An Ocean Wall
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-06.mp3
+        target: en/aij/2027-01-kd/03
+        title: 6. Miracle Water
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-07.mp3
+        target: en/aij/2027-01-kd/03
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-08.mp3
+        target: en/aij/2027-01-kd/03
+        title: 8. A Family Visit
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-09.mp3
+        target: en/aij/2027-01-kd/03
+        title: "9. The Ten Commandments: 1-4"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-10.mp3
+        target: en/aij/2027-01-kd/03
+        title: "10. The Ten Commandments: 5-10"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-11.mp3
+        target: en/aij/2027-01-kd/03
+        title: 11. The Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-12.mp3
+        target: en/aij/2027-01-kd/03
+        title: 12. Building the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-13.mp3
+        target: en/aij/2027-01-kd/03
+        title: 13. Remembering God’s Goodness
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-04.mp3
+        target: en/aij/2027-01-kd/04
+        title: 4. The Painted Doorposts
+        podcast:
+          title: "Lesson 4 – The Painted Doorposts (January 17-23)"
+          description: "Kindergarten, Year B, Quarter 1, lesson 4<br/>BIG IDEA: God’s way is best. I am saved by trusting Him.<br/>This week’s lesson is based on Exodus 11; 12; 13:1-16; with insights from Patriarchs and Prophets, pp. 273-282.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:08:57"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-01.mp3
+        target: en/aij/2027-01-kd/04
+        title: 1. A Baby and a Basket
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-02.mp3
+        target: en/aij/2027-01-kd/04
+        title: 2. God in the Burning Bush
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-03.mp3
+        target: en/aij/2027-01-kd/04
+        title: 3. “Let My People Go”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-05.mp3
+        target: en/aij/2027-01-kd/04
+        title: 5. An Ocean Wall
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-06.mp3
+        target: en/aij/2027-01-kd/04
+        title: 6. Miracle Water
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-07.mp3
+        target: en/aij/2027-01-kd/04
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-08.mp3
+        target: en/aij/2027-01-kd/04
+        title: 8. A Family Visit
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-09.mp3
+        target: en/aij/2027-01-kd/04
+        title: "9. The Ten Commandments: 1-4"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-10.mp3
+        target: en/aij/2027-01-kd/04
+        title: "10. The Ten Commandments: 5-10"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-11.mp3
+        target: en/aij/2027-01-kd/04
+        title: 11. The Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-12.mp3
+        target: en/aij/2027-01-kd/04
+        title: 12. Building the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-13.mp3
+        target: en/aij/2027-01-kd/04
+        title: 13. Remembering God’s Goodness
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-05.mp3
+        target: en/aij/2027-01-kd/05
+        title: 5. An Ocean Wall
+        podcast:
+          title: "Lesson 5 – An Ocean Wall (January 24-30)"
+          description: "Kindergarten, Year B, Quarter 1, lesson 5<br/>BIG IDEA: God’s way is best. Nothing is impossible for Him.<br/>This week’s lesson is based on Exodus 13:17 to 15:21; and Patriarchs and Prophets, pp. 282-290.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:09:38"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-01.mp3
+        target: en/aij/2027-01-kd/05
+        title: 1. A Baby and a Basket
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-02.mp3
+        target: en/aij/2027-01-kd/05
+        title: 2. God in the Burning Bush
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-03.mp3
+        target: en/aij/2027-01-kd/05
+        title: 3. “Let My People Go”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-04.mp3
+        target: en/aij/2027-01-kd/05
+        title: 4. The Painted Doorposts
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-06.mp3
+        target: en/aij/2027-01-kd/05
+        title: 6. Miracle Water
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-07.mp3
+        target: en/aij/2027-01-kd/05
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-08.mp3
+        target: en/aij/2027-01-kd/05
+        title: 8. A Family Visit
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-09.mp3
+        target: en/aij/2027-01-kd/05
+        title: "9. The Ten Commandments: 1-4"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-10.mp3
+        target: en/aij/2027-01-kd/05
+        title: "10. The Ten Commandments: 5-10"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-11.mp3
+        target: en/aij/2027-01-kd/05
+        title: 11. The Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-12.mp3
+        target: en/aij/2027-01-kd/05
+        title: 12. Building the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-13.mp3
+        target: en/aij/2027-01-kd/05
+        title: 13. Remembering God’s Goodness
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-06.mp3
+        target: en/aij/2027-01-kd/06
+        title: 6. Miracle Water
+        podcast:
+          title: "Lesson 6 – Miracle Water (January 31-February 6)"
+          description: "Kindergarten, Year B, Quarter 1, lesson 6<br/>BIG IDEA: God’s way is best. I will be thankful to Him.<br/>This week’s lesson is based on Exodus 15:22-27 and 17:1-7; and Patriarchs and Prophets, pp. 291-298.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:09:45"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-01.mp3
+        target: en/aij/2027-01-kd/06
+        title: 1. A Baby and a Basket
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-02.mp3
+        target: en/aij/2027-01-kd/06
+        title: 2. God in the Burning Bush
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-03.mp3
+        target: en/aij/2027-01-kd/06
+        title: 3. “Let My People Go”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-04.mp3
+        target: en/aij/2027-01-kd/06
+        title: 4. The Painted Doorposts
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-05.mp3
+        target: en/aij/2027-01-kd/06
+        title: 5. An Ocean Wall
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-07.mp3
+        target: en/aij/2027-01-kd/06
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-08.mp3
+        target: en/aij/2027-01-kd/06
+        title: 8. A Family Visit
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-09.mp3
+        target: en/aij/2027-01-kd/06
+        title: "9. The Ten Commandments: 1-4"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-10.mp3
+        target: en/aij/2027-01-kd/06
+        title: "10. The Ten Commandments: 5-10"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-11.mp3
+        target: en/aij/2027-01-kd/06
+        title: 11. The Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-12.mp3
+        target: en/aij/2027-01-kd/06
+        title: 12. Building the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-13.mp3
+        target: en/aij/2027-01-kd/06
+        title: 13. Remembering God’s Goodness
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-07.mp3
+        target: en/aij/2027-01-kd/07
+        title: 7. Food From Heaven
+        podcast:
+          title: "Lesson 7 – Food From Heaven (February 7-13)"
+          description: "Kindergarten, Year B, Quarter 1, lesson 7<br/>BIG IDEA: God’s way is best. He provides for all of my needs.<br/>This week’s lesson is based on Exodus 16; Numbers 11; and Patriarchs and Prophets, pp. 292-297.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:08:14"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-01.mp3
+        target: en/aij/2027-01-kd/07
+        title: 1. A Baby and a Basket
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-02.mp3
+        target: en/aij/2027-01-kd/07
+        title: 2. God in the Burning Bush
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-03.mp3
+        target: en/aij/2027-01-kd/07
+        title: 3. “Let My People Go”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-04.mp3
+        target: en/aij/2027-01-kd/07
+        title: 4. The Painted Doorposts
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-05.mp3
+        target: en/aij/2027-01-kd/07
+        title: 5. An Ocean Wall
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-06.mp3
+        target: en/aij/2027-01-kd/07
+        title: 6. Miracle Water
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-08.mp3
+        target: en/aij/2027-01-kd/07
+        title: 8. A Family Visit
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-09.mp3
+        target: en/aij/2027-01-kd/07
+        title: "9. The Ten Commandments: 1-4"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-10.mp3
+        target: en/aij/2027-01-kd/07
+        title: "10. The Ten Commandments: 5-10"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-11.mp3
+        target: en/aij/2027-01-kd/07
+        title: 11. The Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-12.mp3
+        target: en/aij/2027-01-kd/07
+        title: 12. Building the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-13.mp3
+        target: en/aij/2027-01-kd/07
+        title: 13. Remembering God’s Goodness
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-08.mp3
+        target: en/aij/2027-01-kd/08
+        title: 8. A Family Visit
+        podcast:
+          title: "Lesson 8 – A Family Visit (February 14-20)"
+          description: "Kindergarten, Year B, Quarter 1, lesson 8<br/>BIG IDEA: God’s way is best. He made families to love each other.<br/>This week’s lesson is based on Exodus 18; and Patriarchs and Prophets, pp. 300, 301.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:08:26"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-01.mp3
+        target: en/aij/2027-01-kd/08
+        title: 1. A Baby and a Basket
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-02.mp3
+        target: en/aij/2027-01-kd/08
+        title: 2. God in the Burning Bush
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-03.mp3
+        target: en/aij/2027-01-kd/08
+        title: 3. “Let My People Go”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-04.mp3
+        target: en/aij/2027-01-kd/08
+        title: 4. The Painted Doorposts
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-05.mp3
+        target: en/aij/2027-01-kd/08
+        title: 5. An Ocean Wall
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-06.mp3
+        target: en/aij/2027-01-kd/08
+        title: 6. Miracle Water
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-07.mp3
+        target: en/aij/2027-01-kd/08
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-09.mp3
+        target: en/aij/2027-01-kd/08
+        title: "9. The Ten Commandments: 1-4"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-10.mp3
+        target: en/aij/2027-01-kd/08
+        title: "10. The Ten Commandments: 5-10"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-11.mp3
+        target: en/aij/2027-01-kd/08
+        title: 11. The Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-12.mp3
+        target: en/aij/2027-01-kd/08
+        title: 12. Building the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-13.mp3
+        target: en/aij/2027-01-kd/08
+        title: 13. Remembering God’s Goodness
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-09.mp3
+        target: en/aij/2027-01-kd/09
+        title: "9. The Ten Commandments: 1-4"
+        podcast:
+          title: "Lesson 9 – The Ten Commandments: 1-4 (February 21-27)"
+          description: "Kindergarten, Year B, Quarter 1, lesson 9<br/>BIG IDEA: God’s way is best. I will put Him first.<br/>This week’s lesson is based on Exodus 20:1-11; and Patriarchs and Prophets, pp. 303-314.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:08:04"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-01.mp3
+        target: en/aij/2027-01-kd/09
+        title: 1. A Baby and a Basket
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-02.mp3
+        target: en/aij/2027-01-kd/09
+        title: 2. God in the Burning Bush
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-03.mp3
+        target: en/aij/2027-01-kd/09
+        title: 3. “Let My People Go”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-04.mp3
+        target: en/aij/2027-01-kd/09
+        title: 4. The Painted Doorposts
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-05.mp3
+        target: en/aij/2027-01-kd/09
+        title: 5. An Ocean Wall
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-06.mp3
+        target: en/aij/2027-01-kd/09
+        title: 6. Miracle Water
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-07.mp3
+        target: en/aij/2027-01-kd/09
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-08.mp3
+        target: en/aij/2027-01-kd/09
+        title: 8. A Family Visit
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-10.mp3
+        target: en/aij/2027-01-kd/09
+        title: "10. The Ten Commandments: 5-10"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-11.mp3
+        target: en/aij/2027-01-kd/09
+        title: 11. The Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-12.mp3
+        target: en/aij/2027-01-kd/09
+        title: 12. Building the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-13.mp3
+        target: en/aij/2027-01-kd/09
+        title: 13. Remembering God’s Goodness
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-10.mp3
+        target: en/aij/2027-01-kd/10
+        title: "10. The Ten Commandments: 5-10"
+        podcast:
+          title: "Lesson 10 – The Ten Commandments: 5-10 (February 28-March 6)"
+          description: "Kindergarten, Year B, Quarter 1, lesson 10<br/>BIG IDEA: God’s way is best. He teaches me to love others.<br/>This week’s lesson is based on Exodus 20; and Patriarchs and Prophets, pp. 303-314.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:06:57"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-01.mp3
+        target: en/aij/2027-01-kd/10
+        title: 1. A Baby and a Basket
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-02.mp3
+        target: en/aij/2027-01-kd/10
+        title: 2. God in the Burning Bush
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-03.mp3
+        target: en/aij/2027-01-kd/10
+        title: 3. “Let My People Go”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-04.mp3
+        target: en/aij/2027-01-kd/10
+        title: 4. The Painted Doorposts
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-05.mp3
+        target: en/aij/2027-01-kd/10
+        title: 5. An Ocean Wall
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-06.mp3
+        target: en/aij/2027-01-kd/10
+        title: 6. Miracle Water
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-07.mp3
+        target: en/aij/2027-01-kd/10
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-08.mp3
+        target: en/aij/2027-01-kd/10
+        title: 8. A Family Visit
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-09.mp3
+        target: en/aij/2027-01-kd/10
+        title: "9. The Ten Commandments: 1-4"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-11.mp3
+        target: en/aij/2027-01-kd/10
+        title: 11. The Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-12.mp3
+        target: en/aij/2027-01-kd/10
+        title: 12. Building the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-13.mp3
+        target: en/aij/2027-01-kd/10
+        title: 13. Remembering God’s Goodness
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-11.mp3
+        target: en/aij/2027-01-kd/11
+        title: 11. The Golden Calf
+        podcast:
+          title: "Lesson 11 – The Golden Calf (March 7-13)"
+          description: "Kindergarten, Year B, Quarter 1, lesson 11<br/>BIG IDEA: God’s way is best. I can choose Him.<br/>This week’s lesson is based on Exodus 24; 34; and Patriarchs and Prophets, pp. 315-330.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:09:34"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-01.mp3
+        target: en/aij/2027-01-kd/11
+        title: 1. A Baby and a Basket
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-02.mp3
+        target: en/aij/2027-01-kd/11
+        title: 2. God in the Burning Bush
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-03.mp3
+        target: en/aij/2027-01-kd/11
+        title: 3. “Let My People Go”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-04.mp3
+        target: en/aij/2027-01-kd/11
+        title: 4. The Painted Doorposts
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-05.mp3
+        target: en/aij/2027-01-kd/11
+        title: 5. An Ocean Wall
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-06.mp3
+        target: en/aij/2027-01-kd/11
+        title: 6. Miracle Water
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-07.mp3
+        target: en/aij/2027-01-kd/11
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-08.mp3
+        target: en/aij/2027-01-kd/11
+        title: 8. A Family Visit
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-09.mp3
+        target: en/aij/2027-01-kd/11
+        title: "9. The Ten Commandments: 1-4"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-10.mp3
+        target: en/aij/2027-01-kd/11
+        title: "10. The Ten Commandments: 5-10"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-12.mp3
+        target: en/aij/2027-01-kd/11
+        title: 12. Building the Sanctuary
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-13.mp3
+        target: en/aij/2027-01-kd/11
+        title: 13. Remembering God’s Goodness
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-12.mp3
+        target: en/aij/2027-01-kd/12
+        title: 12. Building the Sanctuary
+        podcast:
+          title: "Lesson 12 – Building the Sanctuary (March 14-20)"
+          description: "Kindergarten, Year B, Quarter 1, lesson 12<br/>BIG IDEA: God’s way is best. He wants to be with me.<br/>This week’s lesson is based on Exodus 24-27; 30; 37; and Patriarchs and Prophets, pp. 343-356.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:08:35"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-01.mp3
+        target: en/aij/2027-01-kd/12
+        title: 1. A Baby and a Basket
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-02.mp3
+        target: en/aij/2027-01-kd/12
+        title: 2. God in the Burning Bush
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-03.mp3
+        target: en/aij/2027-01-kd/12
+        title: 3. “Let My People Go”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-04.mp3
+        target: en/aij/2027-01-kd/12
+        title: 4. The Painted Doorposts
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-05.mp3
+        target: en/aij/2027-01-kd/12
+        title: 5. An Ocean Wall
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-06.mp3
+        target: en/aij/2027-01-kd/12
+        title: 6. Miracle Water
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-07.mp3
+        target: en/aij/2027-01-kd/12
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-08.mp3
+        target: en/aij/2027-01-kd/12
+        title: 8. A Family Visit
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-09.mp3
+        target: en/aij/2027-01-kd/12
+        title: "9. The Ten Commandments: 1-4"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-10.mp3
+        target: en/aij/2027-01-kd/12
+        title: "10. The Ten Commandments: 5-10"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-11.mp3
+        target: en/aij/2027-01-kd/12
+        title: 11. The Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-13.mp3
+        target: en/aij/2027-01-kd/12
+        title: 13. Remembering God’s Goodness
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-13.mp3
+        target: en/aij/2027-01-kd/13
+        title: 13. Remembering God’s Goodness
+        podcast:
+          title: "Lesson 13 – Remembering God’s Goodness (March 20-27)"
+          description: "Kindergarten, Year B, Quarter 1, lesson 13<br/>BIG IDEA: God’s way is best. I will remember all His good works.<br/>This week’s lesson is based on Ex 30:7-10; 36-39; 40:31, 34-38; and Patriarchs and Prophets, pp. 343-358.<br/>Visit our website https://aliveinjesus.info"
+          duration: "00:08:02"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-01.mp3
+        target: en/aij/2027-01-kd/13
+        title: 1. A Baby and a Basket
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-02.mp3
+        target: en/aij/2027-01-kd/13
+        title: 2. God in the Burning Bush
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-03.mp3
+        target: en/aij/2027-01-kd/13
+        title: 3. “Let My People Go”
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-04.mp3
+        target: en/aij/2027-01-kd/13
+        title: 4. The Painted Doorposts
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-05.mp3
+        target: en/aij/2027-01-kd/13
+        title: 5. An Ocean Wall
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-06.mp3
+        target: en/aij/2027-01-kd/13
+        title: 6. Miracle Water
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-07.mp3
+        target: en/aij/2027-01-kd/13
+        title: 7. Food From Heaven
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-08.mp3
+        target: en/aij/2027-01-kd/13
+        title: 8. A Family Visit
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-09.mp3
+        target: en/aij/2027-01-kd/13
+        title: "9. The Ten Commandments: 1-4"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-10.mp3
+        target: en/aij/2027-01-kd/13
+        title: "10. The Ten Commandments: 5-10"
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-11.mp3
+        target: en/aij/2027-01-kd/13
+        title: 11. The Golden Calf
+      - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-kd/assets/KD-12.mp3
+        target: en/aij/2027-01-kd/13
+        title: 12. Building the Sanctuary
