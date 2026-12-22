@@ -1,12 +1,20 @@
----
-  title: "Gesù nelle profezie apocalittiche"
-  description: "Mi ricordo di aver incontrato da bambino un personaggio pittoresco che era sia un artista di talento che uno studioso appassionato delle profezie bibliche."
-  human_date: "Gennaio · Febbraio · Marzo 2027"
-  start_date: "27/12/2026"
-  end_date: "27/03/2027"
-  color_primary: "#EC864E"
-  color_primary_dark: "#B1643A"
-  splash: true
-  credits:
-    - name: Autore
-      value: "Chester V. Clark III"
+title: Gesù nelle profezie apocalittiche
+description: >-
+  Mi ricordo di aver incontrato da bambino un personaggio pittoresco che era sia
+  un artista di talento che uno studioso appassionato delle profezie bibliche.
+human_date: Gennaio · Febbraio · Marzo 2027
+start_date: 27/12/2026
+end_date: 27/03/2027
+color_primary: '#EC864E'
+color_primary_dark: '#B1643A'
+splash: true
+credits:
+  - name: Autore
+    value: Chester V. Clark III
+covers:
+  landscape: >-
+    https://sabbath-school-resources-assets.adventech.io/it/ss/2027-01-cq/assets/cover-landscape.png
+  square: >-
+    https://sabbath-school-resources-assets.adventech.io/it/ss/2027-01-cq/assets/cover-square.png
+  portrait: >-
+    https://sabbath-school-resources-assets.adventech.io/it/ss/2027-01-cq/assets/cover.png
