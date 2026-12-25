@@ -14,6 +14,15 @@
     view: square
     resources:
       - en-devo-dh-reading-plan*
+  - group: Ten Days of Prayer
+    view: tile
+    resources:
+      - en-devo-ten-days-of-prayer-2027
+      - en-devo-ten-days-of-prayer-2027-childrens-resource
+      - en-devo-ten-days-of-prayer-2026
+      - en-devo-ten-days-of-prayer-2026-childrens-resource
+      - en-devo-ten-days-of-prayer-2025
+      - en-devo-ten-days-of-prayer-2025-childrens-resource
   - group: Week of Prayer
     view: folio
     resources:
@@ -28,15 +37,6 @@
       - en-devo-2026-quarterly-days-of-prayer-and-fasting
       - en-devo-stewardship-revival-week-2025
       - en-devo-2025-quarterly-days-of-prayer-and-fasting
-  - group: Ten Days of Prayer
-    view: tile
-    resources:
-      - en-devo-ten-days-of-prayer-2027
-      - en-devo-ten-days-of-prayer-2027-childrens-resource
-      - en-devo-ten-days-of-prayer-2026
-      - en-devo-ten-days-of-prayer-2026-childrens-resource
-      - en-devo-ten-days-of-prayer-2025
-      - en-devo-ten-days-of-prayer-2025-childrens-resource
   - group: Revival & Reformation
     view: folio
     resources:
