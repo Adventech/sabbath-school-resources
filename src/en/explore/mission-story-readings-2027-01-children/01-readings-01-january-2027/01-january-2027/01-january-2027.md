@@ -3,7 +3,7 @@ title: We Are the Pathfinders Strong…
 date: 02/01/2027
 ---
 
-![José](image.png)
+![José](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01-children/01-readings-01-january-2027-01-january-2027/image.png)
 
 José was only 12 years old when he began working in a market in the Central African country of Cameroon. His family had moved there from Equatorial Guinea in West Africa because of his father’s job. But after some years, José’s father lost his work, and the family faced difficult times.
 

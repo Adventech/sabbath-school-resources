@@ -10,11 +10,18 @@ author: advmission
 credits:
   - name: Copyright
     value: >-
-      Copyright © 2026 by the Office of Adventist Mission, General Conference of Seventh-day
-      Adventists
+      Copyright © 2026 by the Office of Adventist Mission, General Conference of
+      Seventh-day Adventists
   - name: Editor
     value: Gina Wahlen
   - name: Editorial Assistant
     value: Wendy Trim
   - name: Layout Editor
     value: Emily Harding
+covers:
+  landscape: >-
+    https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01/assets/cover-landscape.png
+  square: >-
+    https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01/assets/cover-square.png
+  portrait: >-
+    https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01/assets/cover.png

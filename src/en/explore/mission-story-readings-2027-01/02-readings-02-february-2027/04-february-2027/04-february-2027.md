@@ -3,7 +3,7 @@ title: Finding My Way Home
 date: 27/02/2027
 ---
 
-![Julio](image.png)
+![Julio](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01/02-readings-02-february-2027-04-february-2027/image.png)
 
 I was born into a Seventh-day Adventist family in Equatorial Guinea. As the oldest child, I often felt that everyone expected me to set the right example. But sometimes that was difficult. I didn’t have an older brother to guide me. Many times, I felt alone.
 

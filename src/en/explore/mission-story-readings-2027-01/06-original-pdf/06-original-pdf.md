@@ -1,6 +1,6 @@
 ---
 title: Original PDF
 pdf:
-  - src: mqa27q1.pdf
+  - src: https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01/06-original-pdf/mqa27q1.pdf
     title: Q1 2027
 ---

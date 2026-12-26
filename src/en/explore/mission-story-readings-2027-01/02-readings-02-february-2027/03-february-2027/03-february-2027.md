@@ -3,7 +3,7 @@ title: Never Too Far
 date: 20/02/2027
 ---
 
-![Natálio](image.png)
+![Natálio](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01/02-readings-02-february-2027-03-february-2027/image.png)
 
 When people see Natálio today, they see a respected painter, a devoted husband, and a faithful member of the Seventh-day Adventist Church. They see a man who is trusted by his neighbors and welcomed into their homes.
 

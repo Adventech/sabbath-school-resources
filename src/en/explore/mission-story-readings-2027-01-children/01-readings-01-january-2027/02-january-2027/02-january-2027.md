@@ -3,7 +3,7 @@ title: A Special God
 date: 09/01/2027
 ---
 
-![Naomi](image.png)
+![Naomi](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01-children/01-readings-01-january-2027-02-january-2027/image.png)
 
 Naomi still remembers the terrifying moment when the sand reached her chest.
 

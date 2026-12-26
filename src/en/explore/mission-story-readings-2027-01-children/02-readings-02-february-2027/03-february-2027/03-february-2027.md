@@ -3,7 +3,7 @@ title: God Answers Prayers
 date: 20/02/2027
 ---
 
-![Dona](image.png)
+![Dona](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01-children/02-readings-02-february-2027-03-february-2027/image.png)
 
 Dona’s classmates laughed at her. “You act so spiritual,” they teased. “We are pagans, and you are always going to church!”
 

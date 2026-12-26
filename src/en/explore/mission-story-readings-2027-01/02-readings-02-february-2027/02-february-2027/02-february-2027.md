@@ -3,7 +3,7 @@ title: Becoming a Champion
 date: 13/02/2027
 ---
 
-![Elton](image.png)
+![Elton](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01/02-readings-02-february-2027-02-february-2027/image.png)
 
 Elton grew up on the rugged island of Santo Antão in Cabo Verde. Like many young men, he dreamed of success and recognition. Through hard work and determination, he became one of the country’s top cyclists and won the national cycling championship in 2008.
 

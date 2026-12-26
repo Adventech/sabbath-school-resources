@@ -3,7 +3,7 @@ title: The Fire That Never Spread
 date: 16/01/2027
 ---
 
-![Eugène](image.png)
+![Eugène](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01/01-readings-01-january-2027-03-january-2027/image.png)
 
 Eugène serves as a Global Mission Pioneer in northern Côte d’Ivoire, a region where sharing the gospel can be challenging. Many people in the area come from a dominant non-Christian religion, while others have little interest in religion at all. Yet Eugène is passionate about introducing people to Jesus.
 

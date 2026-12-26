@@ -3,7 +3,7 @@ title: God’s Miracle
 date: 27/02/2027
 ---
 
-![Manasse](image.png)
+![Manasse](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01-children/02-readings-02-february-2027-04-february-2027/image.png)
 
 Manasse faced a difficult decision. He had the opportunity to receive an important government scholarship that would greatly reduce his school expenses.
 
@@ -55,7 +55,7 @@ _Part of this quarter’s Thirteenth Sabbath Offering will help support Adventis
 
 The national animal of Côte d’Ivoire is the African Forest Elephant. It is the largest animal in the country and has long ivory tusks. The country gets its name from this animal— Côte d’Ivoire, meaning Ivory Coast. The National Bird is the White-cheeked Turaco. The National Tree is the African Oil Palm, and the National Flower is the Baobab Flower. The flowers of the baobab tree (also known as the Tree of Life) are widely associated with the nation’s tropical landscape.
 
-![Country illustration — BigStockPhoto.com](image2.png)
+![Country illustration — BigStockPhoto.com](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01-children/02-readings-02-february-2027-04-february-2027/image2.png)
 
 ```=Story Tips
 

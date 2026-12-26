@@ -3,7 +3,7 @@ title: From Prison to Church
 date: 06/02/2027
 ---
 
-![Adilson](image.png)
+![Adilson](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01/02-readings-02-february-2027-01-february-2027/image.png)
 
 Adilson was only 13 years old when he joined a gang of about ten members. He became part of a group of young people involved in criminal activities, including robberies, assaults, drug trafficking, drug use, and violent confrontations with rival groups.
 

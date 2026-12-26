@@ -3,7 +3,7 @@ title: Faithful No Matter the Cost
 date: 02/01/2027
 ---
 
-![Sylvester](image.png)
+![Sylvester](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01/01-readings-01-january-2027-01-january-2027/image.png)
 
 When I was admitted to the National School of Statistics and Applied Economics (ENSEA) in Abidjan I felt that a dream had come true.
 

@@ -3,7 +3,7 @@ title: The Power of Prayer
 date: 30/01/2027
 ---
 
-![Ivanildo](image.png)
+![Ivanildo](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01/01-readings-01-january-2027-05-january-2027/image.png)
 
 When earth and heaven unite through prayer, the impossible becomes real. I am living proof of that. My journey—from my conversion in the islands of Cabo Verde to my pastoral ministry in the United States—is a testimony that God still performs miracles when His children cry out.
 

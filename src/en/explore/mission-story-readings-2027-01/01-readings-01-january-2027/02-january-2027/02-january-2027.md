@@ -3,7 +3,7 @@ title: The Adventists Kept Finding Me
 date: 09/01/2027
 ---
 
-![Danielle](image.png)
+![Danielle](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01/01-readings-01-january-2027-02-january-2027/image.png)
 
 When I look back on my life, I can see that God was leading me long before I realized it. Again and again, He placed Seventh-day Adventists in my path. At first, I did not understand why. Now I know He was gently calling me to Him.
 

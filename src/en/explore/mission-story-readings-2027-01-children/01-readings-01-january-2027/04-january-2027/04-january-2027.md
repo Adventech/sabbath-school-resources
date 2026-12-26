@@ -3,7 +3,7 @@ title: Knowing Jesus Better
 date: 23/01/2027
 ---
 
-![Favour](image.png)
+![Favour](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01-children/01-readings-01-january-2027-04-january-2027/image.png)
 
 Favour thought she was only going to Abidjan for a holiday; instead, the trip changed her life forever.
 

@@ -3,7 +3,7 @@ title: A Changed Life
 date: 16/01/2027
 ---
 
-![Saint-Clair](image.png)
+![Saint-Clair](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01-children/01-readings-01-january-2027-03-january-2027/image.png)
 
 Saint-Clair stopped walking and listened carefully. Someone was preaching nearby.
 

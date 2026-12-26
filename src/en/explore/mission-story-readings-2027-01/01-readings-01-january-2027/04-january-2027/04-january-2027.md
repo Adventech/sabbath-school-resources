@@ -3,7 +3,7 @@ title: The Flyer That Wasn’t Forgotten
 date: 23/01/2027
 ---
 
-![Dalli](image.png)
+![Dalli](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01/01-readings-01-january-2027-04-january-2027/image.png)
 
 When Dalli, a Global Mission Pioneer, arrived in Beago, a village on the outskirts of Abidjan, he knew the work would not be easy.
 
