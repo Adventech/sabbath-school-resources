@@ -369,6 +369,10 @@ let processDocuments = async function (language, resourceType, resourceGlob) {
                 appended.push(`{#[${documentInfo.index}/_talking-points.md]}`)
             }
 
+            if (fs.pathExistsSync(`${SOURCE_DIR}/${document.replace('/info.yml', '')}/_questions-teaching.md`)) {
+                appended.push(`{#[${documentInfo.index}/_questions-teaching.md]}`)
+            }
+
             if (appended.length > 0) {
                 append = `\n\n---\n\n` + appended.join('\n\n')
             }
