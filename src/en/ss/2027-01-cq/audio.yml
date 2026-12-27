@@ -1,30 +1,97 @@
 ---
   audio:
     - artist: inVerse Bible
+      podcast:
+        source: 'english-inverse.xml'
       tracks:
         - src: https://sabbath-school-media-tmp.s3.amazonaws.com/audio/en/2027-01/INV_2027_Q1_L01.mp3
           target: en/ss/2027-01-cq/01
+          podcast:
+            title: "Lesson 1 – The Purpose of Prophecy (December 27-January 2)"
+            image: https://sabbath-school-resources-assets.adventech.io/en/ss/2027-01-cq/assets/01.png
+            duration: "00:29:01"
+            description: "An introduction to the book of Daniel, one of the primary biblical books regarding apocalyptic prophecy."
         - src: https://sabbath-school-media-tmp.s3.amazonaws.com/audio/en/2027-01/INV_2027_Q1_L02.mp3
           target: en/ss/2027-01-cq/02
+          podcast:
+            title: "Lesson 2 – Decoding the Prophecies (January 3-9)"
+            image: https://sabbath-school-resources-assets.adventech.io/en/ss/2027-01-cq/assets/02.png
+            duration: "00:29:01"
+            description: "An example of the “repeat and enlarge” principle, Daniel 7 provides more details on the prophecy we studied last week."
         - src: https://sabbath-school-media-tmp.s3.amazonaws.com/audio/en/2027-01/INV_2027_Q1_L03.mp3
           target: en/ss/2027-01-cq/03
+          podcast:
+            title: "Lesson 3 – The Prophet’s Dilemma (January 10-16)"
+            image: https://sabbath-school-resources-assets.adventech.io/en/ss/2027-01-cq/assets/03.png
+            duration: "00:29:01"
+            description: "A look at Daniel 8, the 2,300-day prophecy, and what we can learn from the Great Disappointment."
         - src: https://sabbath-school-media-tmp.s3.amazonaws.com/audio/en/2027-01/INV_2027_Q1_L04.mp3
           target: en/ss/2027-01-cq/04
+          podcast:
+            title: "Lesson 4 – Problems in the Church (January 17-23)"
+            image: https://sabbath-school-resources-assets.adventech.io/en/ss/2027-01-cq/assets/04.png
+            duration: "00:29:01"
+            description: "Daniel’s prayer in Daniel 9 shows us how to respond humbly to sin and problems in the church."
         - src: https://sabbath-school-media-tmp.s3.amazonaws.com/audio/en/2027-01/INV_2027_Q1_L05.mp3
           target: en/ss/2027-01-cq/05
+          podcast:
+            title: "Lesson 5 – Living with Uncertainty (January 24-30)"
+            image: https://sabbath-school-resources-assets.adventech.io/en/ss/2027-01-cq/assets/05.png
+            duration: "00:29:01"
+            description: "Troubled by a vision he could not understand, Daniel turns to Scripture and prayer, and God sends an answer."
         - src: https://sabbath-school-media-tmp.s3.amazonaws.com/audio/en/2027-01/INV_2027_Q1_L06.mp3
           target: en/ss/2027-01-cq/06
+          podcast:
+            title: "Lesson 6 – The Case for the Year-Day Principle (January 31-February 6)"
+            image: https://sabbath-school-resources-assets.adventech.io/en/ss/2027-01-cq/assets/06.png
+            duration: "00:29:01"
+            description: "An exploration of the biblical evidence that a day in symbolic apocalyptic prophecy represents a literal year."
         - src: https://sabbath-school-media-tmp.s3.amazonaws.com/audio/en/2027-01/INV_2027_Q1_L07.mp3
           target: en/ss/2027-01-cq/07
+          podcast:
+            title: "Lesson 7 – Jesus, Right on Time (February 7-13)"
+            image: https://sabbath-school-resources-assets.adventech.io/en/ss/2027-01-cq/assets/07.png
+            duration: "00:29:01"
+            description: "The seventy-week prophecy of Daniel 9 points to the coming of Jesus, the Messiah, at exactly the right time."
         - src: https://sabbath-school-media-tmp.s3.amazonaws.com/audio/en/2027-01/INV_2027_Q1_L08.mp3
           target: en/ss/2027-01-cq/08
+          podcast:
+            title: "Lesson 8 – Jesus Makes Things Right (February 14-20)"
+            image: https://sabbath-school-resources-assets.adventech.io/en/ss/2027-01-cq/assets/08.png
+            duration: "00:29:01"
+            description: "A study of the end of the seventy weeks and the 2,300-day prophecy of Daniel 8:14, which leads to the cleansing of the sanctuary."
         - src: https://sabbath-school-media-tmp.s3.amazonaws.com/audio/en/2027-01/INV_2027_Q1_L09.mp3
           target: en/ss/2027-01-cq/09
+          podcast:
+            title: "Lesson 9 – A Revelation of Jesus (February 21-27)"
+            image: https://sabbath-school-resources-assets.adventech.io/en/ss/2027-01-cq/assets/09.png
+            duration: "00:29:02"
+            description: "An introduction to the book of Revelation, in which Jesus is both the central figure and the One who gives the message."
         - src: https://sabbath-school-media-tmp.s3.amazonaws.com/audio/en/2027-01/INV_2027_Q1_L10.mp3
           target: en/ss/2027-01-cq/10
+          podcast:
+            title: "Lesson 10 – Jesus in the Seven Churches (February 28-March 6)"
+            image: https://sabbath-school-resources-assets.adventech.io/en/ss/2027-01-cq/assets/10.png
+            duration: "00:29:01"
+            description: "The letters to the seven churches in Revelation 2 and 3 trace the history of the Christian church and show that Jesus walks close to His people."
         - src: https://sabbath-school-media-tmp.s3.amazonaws.com/audio/en/2027-01/INV_2027_Q1_L11.mp3
           target: en/ss/2027-01-cq/11
+          podcast:
+            title: "Lesson 11 – Jesus in the Seven Seals (March 7-13)"
+            image: https://sabbath-school-resources-assets.adventech.io/en/ss/2027-01-cq/assets/11.png
+            duration: "00:29:01"
+            description: "In a world that seems out of control, Revelation 4–6 shows God on His throne and Jesus, the Lamb, worthy to open the seven seals."
         - src: https://sabbath-school-media-tmp.s3.amazonaws.com/audio/en/2027-01/INV_2027_Q1_L12.mp3
           target: en/ss/2027-01-cq/12
+          podcast:
+            title: "Lesson 12 – Jesus in the Seven Trumpets (March 14-20)"
+            image: https://sabbath-school-resources-assets.adventech.io/en/ss/2027-01-cq/assets/12.png
+            duration: "00:29:01"
+            description: "An overview of the seven trumpets of Revelation 8–11, which describe God’s judgments against those who have persecuted His people."
         - src: https://sabbath-school-media-tmp.s3.amazonaws.com/audio/en/2027-01/INV_2027_Q1_L13.mp3
           target: en/ss/2027-01-cq/13
+          podcast:
+            title: "Lesson 13 – Jesus as Conquering King (March 21-27)"
+            image: https://sabbath-school-resources-assets.adventech.io/en/ss/2027-01-cq/assets/13.png
+            duration: "00:29:01"
+            description: "The prophecies of Revelation converge on the promise that Jesus will return as conquering King to rescue His people."
