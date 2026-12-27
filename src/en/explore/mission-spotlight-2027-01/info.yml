@@ -1,0 +1,17 @@
+title: Quarter 1, 2027
+kind: blog
+subtitle: 'Mission Spotlight: Quarter 1, 2027'
+primaryColor: '#1D2435'
+primaryColorDark: '#121621'
+featuredResourcesView: tile
+displayCoversInTableOfContents: true
+preferredCover: landscape
+cta:
+  text: WATCH
+covers:
+  landscape: >-
+    https://sabbath-school-resources-assets.adventech.io/en/explore/mission-spotlight-2027-01/assets/cover-landscape.png
+  square: >-
+    https://sabbath-school-resources-assets.adventech.io/en/explore/mission-spotlight-2027-01/assets/cover-square.png
+  portrait: >-
+    https://sabbath-school-resources-assets.adventech.io/en/explore/mission-spotlight-2027-01/assets/cover.png

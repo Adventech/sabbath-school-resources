@@ -2,7 +2,7 @@ audio:
   - artist: Alive in Jesus
     podcast:
       source: 'english-aij-beginner.xml'
-      image: episodeart-bg-b01.jpg
+      image: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-bg/assets/episodeart-bg-b01.jpg
     tracks:
       - src: https://sabbath-school-resources-assets.adventech.io/en/aij/2027-01-bg/assets/BG-01.mp3
         target: en/aij/2027-01-bg/01
