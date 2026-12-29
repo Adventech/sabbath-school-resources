@@ -77,7 +77,7 @@ The cocoa beans are taken from large cocoa pods that grow on trees. Inside each 
 
 Some popular foods made from cocoa beans are chocolate bars, hot chocolate, chocolate cake, brownies, chocolate chip cookies, chocolate ice cream, chocolate spreads, and more!
 
-![Country illustration — BigStockPhoto.com](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01-children/01-readings-01-january-2027-05-january-2027/image2.png)
+![](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01-children/01-readings-01-january-2027-05-january-2027/image2.png)
 
 ```=Story Tips
 

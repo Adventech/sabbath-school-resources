@@ -65,7 +65,7 @@ _Part of this quarter’s Thirteenth Sabbath Offering will help support programs
 
 Côte d’Ivoire is the most biodiverse country in West Africa, with more than 1,200 animal species such as the pygmy hippo and 4,700 plant species. The country has nine national parks; the largest is Assgny National Park, which is around 42,000 acres (17,000 hectares).
 
-![Country illustration — BigStockPhoto.com](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01-children/02-readings-02-february-2027-02-february-2027/image2.png)
+![](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01-children/02-readings-02-february-2027-02-february-2027/image2.png)
 
 ```=Story Tips
 
