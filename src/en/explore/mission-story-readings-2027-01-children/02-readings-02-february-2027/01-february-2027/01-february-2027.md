@@ -63,7 +63,7 @@ People in Côte d’Ivoire enjoy foods that are popular in many West African cou
 
 One of the most popular foods in Côte d’Ivoire is called Fufu. Fufu is a soft dough-like food made from cassava or green plantains. Many families enjoy eating it with soups or sauces.
 
-![Country illustration — BigStockPhoto.com](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01-children/02-readings-02-february-2027-01-february-2027/image2.png)
+![](https://sabbath-school-resources-assets.adventech.io/en/explore/mission-story-readings-2027-01-children/02-readings-02-february-2027-01-february-2027/image2.png)
 
 ```=Story Tips
 
