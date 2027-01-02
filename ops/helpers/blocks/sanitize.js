@@ -5,7 +5,7 @@ export const sanitize = function (text) {
     if (ret) {
         ret = sanitizeHtml(text, {
             allowedTags: [ ]
-        })
+        }).replaceAll("&amp;", "&")
     }
     return ret
 }
